@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rana Musthafa | Contact</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #121218;
+      color: #e0e0e0;
+    }
+    header {
+      background-color: #1f1f2e;
+      padding: 40px 10px;
+      text-align: center;
+      border-bottom: 4px solid #4db8de;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+      color: #a8d0ff;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+      font-weight: 700;
+    }
+    nav {
+      margin-top: 15px;
+      text-align: center;
+    }
+    nav a {
+      text-decoration: none;
+      color: #a8d0ff;
+      border: 2px solid #4db8de;
+      padding: 8px 16px;
+      border-radius: 6px;
+      margin: 0 6px;
+      font-weight: 600;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      display: inline-block;
+    }
+    nav a:hover,
+    nav a.active {
+      background-color: #4db8de;
+      color: #121218;
+      transform: scale(1.05);
+    }
+    main.container {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .contact-card {
+      background: #1f1f2e;
+      padding: 30px 35px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(77, 184, 222, 0.4);
+      color: #e0e0e0;
+    }
+    .contact-card h2 {
+      color: #4db8de;
+      margin-bottom: 25px;
+      font-size: 1.8em;
+      border-bottom: 2px solid #4db8de;
+      padding-bottom: 8px;
+      font-weight: 700;
+      text-align: center;
+    }
+    .contact-info p {
+      margin: 15px 0;
+      font-size: 1.1em;
+      text-align: center;
+    }
+    .contact-info a {
+      color: #4db8de;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-form {
+      margin-top: 25px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .contact-form label {
+      font-weight: 600;
+      color: #73c9e6;
+      margin-bottom: 6px;
+      font-size: 1em;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      background-color: #121218;
+      border: 2px solid #4db8de;
+      border-radius: 6px;
+      color: #e0e0e0;
+      font-size: 1em;
+      padding: 10px;
+      resize: vertical;
+      transition: border-color 0.3s ease;
+    }
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: #73c9e6;
+      outline: none;
+    }
+    .contact-form button {
+      background-color: #4db8de;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      color: #121218;
+      font-weight: 700;
+      font-size: 1.1em;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .contact-form button:hover {
+      background-color: #73c9e6;
+    }
+    footer {
+      text-align: center;
+      padding: 20px 10px;
+      border-top: 1px solid #4db8de;
+      margin-top: 60px;
+      font-size: 0.9em;
+      color: #a8d0ff;
+      opacity: 0.8;
+      background-color: #121218;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Get In Touch</h1>
+    <nav>
+      <a href="index.html">Welcome</a>
+      <a href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="contact-card">
+      <h2>Contact Info</h2>
+      <div class="contact-info">
+        <p>Email: <a href="mailto:ranaranamp@gmail.com">ranaranamp@gmail.com</a></p>
+        <p>Phone: 7349227033</p>
+        <p>Location: Kasaragod, Kerala</p>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required />
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Rana Musthafa. All rights reserved.</p>
+  </footer>
+</body>
+</html>

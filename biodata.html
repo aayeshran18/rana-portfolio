@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rana Musthafa | Bio-data</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #121218;
+      color: #e0e0e0;
+    }
+    header {
+      background-color: #1f1f2e;
+      padding: 40px 10px;
+      text-align: center;
+      border-bottom: 4px solid #4db8de;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+      color: #a8d0ff;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2em;
+      font-weight: 700;
+    }
+    nav {
+      margin-top: 15px;
+      text-align: center;
+    }
+    nav a {
+      text-decoration: none;
+      color: #a8d0ff;
+      border: 2px solid #4db8de;
+      padding: 8px 16px;
+      border-radius: 6px;
+      margin: 0 6px;
+      font-weight: 600;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      display: inline-block;
+    }
+    nav a:hover,
+    nav a.active {
+      background-color: #4db8de;
+      color: #121218;
+      transform: scale(1.05);
+    }
+    main.container {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .biodata-card {
+      background: #1f1f2e;
+      border-radius: 12px;
+      padding: 30px 35px;
+      box-shadow: 0 0 20px rgba(77, 184, 222, 0.4);
+      color: #e0e0e0;
+    }
+    .biodata-card h2 {
+      color: #4db8de;
+      margin-bottom: 25px;
+      font-size: 1.8em;
+      border-bottom: 2px solid #4db8de;
+      padding-bottom: 8px;
+      font-weight: 700;
+      text-align: center;
+    }
+    .biodata-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .biodata-list li {
+      padding: 14px 10px;
+      border-bottom: 1px solid #4db8de;
+      font-size: 1.1em;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 25px;
+    }
+    .biodata-list li:last-child {
+      border-bottom: none;
+    }
+    .label {
+      font-weight: 700;
+      color: #73c9e6;
+      flex: 0 0 auto;
+      min-width: 130px;
+    }
+    .value {
+      color: #cbd6f0;
+      flex: 1;
+      word-break: break-word;
+      text-align: left;
+    }
+    footer {
+      text-align: center;
+      padding: 20px 10px;
+      border-top: 1px solid #4db8de;
+      margin-top: 60px;
+      font-size: 0.9em;
+      color: #a8d0ff;
+      opacity: 0.8;
+      background-color: #121218;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bio-data</h1>
+    <nav>
+      <a href="index.html">Welcome</a>
+      <a href="resume.html">Resume</a>
+      <a href="biodata.html" class="active">Bio-data</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="biodata-card">
+      <h2>Personal Information</h2>
+      <ul class="biodata-list">
+        <li><span class="label">Name</span><span class="value">Rana Musthafa</span></li>
+        <li><span class="label">Date of Birth</span><span class="value">18 November 2004</span></li>
+        <li><span class="label">Gender</span><span class="value">Female</span></li>
+        <li><span class="label">Nationality</span><span class="value">Indian</span></li>
+        <li><span class="label">Languages Known</span><span class="value">English, Malayalam, Hindi, Arabic</span></li>
+        <li><span class="label">Address</span><span class="value">Kasaragod, Kerala, India</span></li>
+        <li><span class="label">Hobbies</span><span class="value">Dancing, Reading Books</span></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Rana Musthafa. All rights reserved.</p>
+  </footer>
+</body>
+</html>

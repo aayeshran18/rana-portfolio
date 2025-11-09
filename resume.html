@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rana Musthafa | Resume</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #121218;
+      color: #e0e0e0;
+    }
+    header.hero {
+      background-color: #1f1f2e;
+      color: #a8d0ff;
+      text-align: center;
+      padding: 40px 10px;
+      border-bottom: 4px solid #4db8de;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+    }
+    header.hero h1 {
+      margin: 0;
+      font-size: 2.2em;
+      font-weight: 700;
+    }
+    header.hero p {
+      font-size: 1.1em;
+      margin-top: 5px;
+      opacity: 0.85;
+    }
+    nav.main-nav {
+      margin-top: 15px;
+      text-align: center;
+    }
+    nav.main-nav a {
+      text-decoration: none;
+      color: #a8d0ff;
+      border: 2px solid #4db8de;
+      padding: 8px 16px;
+      border-radius: 6px;
+      margin: 0 6px;
+      font-weight: 600;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      display: inline-block;
+    }
+    nav.main-nav a:hover,
+    nav.main-nav a.active {
+      background-color: #4db8de;
+      color: #121218;
+      transform: scale(1.05);
+    }
+    main.resume-container {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .resume-card {
+      background: #1f1f2e;
+      margin: 25px auto;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(77, 184, 222, 0.4);
+      color: #e0e0e0;
+    }
+    .resume-card h2 {
+      color: #4db8de;
+      margin-bottom: 12px;
+      font-size: 1.5em;
+      border-bottom: 2px solid #4db8de;
+      padding-bottom: 5px;
+    }
+    .resume-card ul {
+      list-style: square;
+      padding-left: 20px;
+    }
+    .resume-card li {
+      margin-bottom: 8px;
+    }
+    .about-section {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .profile-pic {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #4db8de;
+      box-shadow: 0 0 15px rgba(77, 184, 222, 0.6);
+      object-fit: cover;
+    }
+    .about-text {
+      flex: 1;
+      min-width: 250px;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>My Resume</h1>
+    <p>Rana Musthafa | B.E. Computer Science & Engineering (2023–2027)</p>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="resume.html" class="active">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="resume-container">
+    <section class="resume-card">
+      <h2>About Me</h2>
+      <div class="about-section">
+        <img src="images/rana.jpg" alt="Rana Musthafa" class="profile-pic" />
+        <div class="about-text">
+          <p>
+            Hi, I’m <strong>Rana Musthafa</strong> from Kasaragod, Kerala. I’m a Computer Science Engineering student at AJ Institute of Engineering and Technology (2023–2027). I’m passionate about web development, database management, and problem-solving.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="resume-card">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>AJ Institute of Engineering and Technology</strong><br />B.E in Computer Science and Engineering (2023–2027)</li>
+        <li>Higher Secondary Education – GHSS Kasaragod</li>
+      </ul>
+    </section>
+
+    <section class="resume-card">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>PHP & MySQL</li>
+        <li>Python</li>
+        <li>Problem Solving</li>
+      </ul>
+    </section>
+
+    <section class="resume-card">
+      <h2>Projects</h2>
+      <ul>
+        <li>Boat Booking Management System — PHP, MySQL</li>
+        <li>Personal Portfolio Website — HTML, CSS, JS</li>
+      </ul>
+    </section>
+
+    <section class="resume-card">
+      <h2>Achievements</h2>
+      <ul>
+        <li>Participated in college coding contest</li>
+        <li>Completed DBMS mini project with admin panel</li>
+      </ul>
+    </section>
+
+    <section class="resume-card">
+      <h2>Certifications</h2>
+      <ul>
+        <li>Introduction to Python (Online)</li>
+        <li>Front-end Web Development Basics</li>
+      </ul>
+    </section>
+
+    <section class="resume-card">
+      <h2>Contact Info</h2>
+      <p>
+        Email: <a href="mailto:ranaranamp@gmail.com" style="color:#4db8de;">ranaranamp@gmail.com</a><br />
+        Phone: 7349227033<br />
+        Location: Kasaragod, Kerala
+      </p>
+    </section>
+  </main>
+</body>
+</html>
